@@ -1,13 +1,15 @@
 <p align="center">
-  <img src="docs/banniere.svg" alt="Kliq" width="100%">
+  <img src="docs/banniere.svg" alt="Kliq — tes macros souris et clavier, en un clic" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/sandeulo/Kliq/releases/latest/download/Kliq.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Kliq.exe-5F5BEA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
+  <a href="https://github.com/sandeulo/Kliq/releases/latest/download/Kliq.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Kliq.exe-5F5BEA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger Kliq"></a>
+  <a href="#-toutes-les-actions"><img src="https://img.shields.io/badge/D%C3%A9couvrir-les%20actions-312E81?style=for-the-badge" alt="Découvrir les actions"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/sandeulo/Kliq/releases/latest"><img src="https://img.shields.io/github/v/release/sandeulo/Kliq?label=version&color=5F5BEA&style=flat-square" alt="Version"></a>
+  <a href="https://github.com/sandeulo/Kliq/releases"><img src="https://img.shields.io/github/downloads/sandeulo/Kliq/total?label=t%C3%A9l%C3%A9chargements&color=60A5FA&style=flat-square" alt="Téléchargements"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-60A5FA?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/installation-aucune-34D399?style=flat-square" alt="Aucune installation">
   <img src="https://img.shields.io/badge/taille-~500%20Ko-FBBF24?style=flat-square" alt="~500 Ko">
@@ -21,8 +23,29 @@
 </p>
 
 <p align="center">
-  <img src="docs/apercu-sombre.png" alt="Aperçu de Kliq" width="900">
+  <sub>
+    <a href="#-démarrer-en-30-secondes">Démarrer</a> ·
+    <a href="#-toutes-les-actions">Actions</a> ·
+    <a href="#️-déclencheurs-et-répétition">Déclencheurs</a> ·
+    <a href="#-raccourcis-utiles">Raccourcis</a> ·
+    <a href="#-questions-fréquentes">FAQ</a> ·
+    <a href="https://github.com/sandeulo/Kliq/releases">Versions</a>
+  </sub>
 </p>
+
+<p align="center">
+  <img src="docs/apercu-sombre.png" alt="Aperçu de Kliq en thème sombre" width="900">
+</p>
+
+## ✨ En un coup d'œil
+
+| Tu veux… | Kliq fait… |
+|---|---|
+| 🖱️ Coller et envoyer en un bouton | Enchaîner clic, `Ctrl + V` et `Entrée` depuis `Souris 4` |
+| 🔁 Répéter un geste pénible | Boucler une macro, tant que tu maintiens ou en marche / arrêt |
+| 🎯 Cliquer toujours au bon endroit | Suivre la fenêtre même si elle bouge ou change de taille |
+| ⏺️ Créer une macro sans réfléchir | Enregistrer tes gestes une fois et les transformer en actions |
+| 🪶 Un outil qui se fait oublier | Un seul fichier de ~500 Ko, rangé près de l'horloge |
 
 ---
 
@@ -81,14 +104,14 @@
 
 </td>
     <td width="45%" valign="top" align="center">
-      <img src="docs/menu-actions.png" alt="Menu des actions" width="100%">
+      <img src="docs/menu-actions.png" alt="Menu des actions de Kliq" width="100%">
       <br><sub>Le menu « Ajouter une action », rangé par catégorie</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="docs/actions.png" alt="Éditeur d'actions" width="820">
+  <img src="docs/actions.png" alt="Éditeur d'actions de Kliq" width="820">
 </p>
 
 ---
@@ -106,7 +129,7 @@
 | **Pas à pas** | Chaque appui fait l'action suivante, avec une touche pour revenir au début et un petit badge qui montre où tu en es |
 
 <p align="center">
-  <img src="docs/reglages.png" alt="Réglages de répétition" width="820">
+  <img src="docs/reglages.png" alt="Réglages de répétition de Kliq" width="820">
 </p>
 
 ---
@@ -131,8 +154,8 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/apercu-sombre.png" alt="Thème sombre"></td>
-    <td width="50%"><img src="docs/apercu-clair.png" alt="Thème clair"></td>
+    <td width="50%"><img src="docs/apercu-sombre.png" alt="Kliq en thème sombre"></td>
+    <td width="50%"><img src="docs/apercu-clair.png" alt="Kliq en thème clair"></td>
   </tr>
   <tr>
     <td align="center"><sub>Sombre (par défaut)</sub></td>
@@ -187,10 +210,22 @@ Paramètres › Général › <b>Lancer Kliq avec Windows</b>. Il démarre discr
 La croix garde l'app en arrière-plan (les macros restent actives). Pour quitter : clic droit sur l'icône près de l'horloge › <b>Quitter</b>.
 </details>
 
+<details>
+<summary><b>Un autre problème ou une idée ?</b></summary>
+<br>
+Tu peux <a href="https://github.com/sandeulo/Kliq/issues">ouvrir un ticket ici</a> : décris ce que tu faisais, ce que tu attendais et ce qui s'est passé.
+</details>
+
+---
+
+## 🪆 Autre projet du même auteur
+
+[**Matriochka**](https://github.com/sandeulo/Matriochka) — des machines virtuelles Windows 11 qui utilisent ta vraie carte graphique. Tu donnes une ISO, Matriochka s'occupe du reste, en français.
+
 ---
 
 <p align="center">
-  <a href="https://github.com/sandeulo/Kliq/releases/latest/download/Kliq.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20la%20derni%C3%A8re%20version-5F5BEA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
+  <a href="https://github.com/sandeulo/Kliq/releases/latest/download/Kliq.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20la%20derni%C3%A8re%20version-5F5BEA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger la dernière version"></a>
   <br><br>
-  <sub>Windows 10 / 11 · aucune installation · <a href="https://github.com/sandeulo/Kliq/releases">historique des versions</a></sub>
+  <sub>Windows 10 / 11 · aucune installation · <a href="https://github.com/sandeulo/Kliq/releases">historique des versions</a> · <a href="https://github.com/sandeulo/Kliq/issues">signaler un problème</a></sub>
 </p>
