@@ -222,7 +222,7 @@ Tu peux <a href="https://github.com/sandeulo/Kliq/issues">ouvrir un ticket ici</
 
 [**Matriochka**](https://github.com/sandeulo/Matriochka) — des machines virtuelles Windows 11 qui utilisent ta vraie carte graphique. Tu donnes une ISO, Matriochka s'occupe du reste, en français.
 
-[**Plein Cadre**](https://github.com/sandeulo/PleinCadre) — une extension Chrome toute simple : un clic sur l'icône et la vidéo prend tout l'onglet, un autre clic et la page revient comme avant.
+[**Focus**](https://github.com/sandeulo/Focus) — une extension Chrome toute simple : un clic sur l'icône et la vidéo prend tout l'onglet, un autre clic et la page revient comme avant.
 
 ---
 
